@@ -28,3 +28,8 @@ section {
 img {
     height: 200px;
 }
+
+.categoria {
+    display: flex;
+    justify-content: space-around;
+}
